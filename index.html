@@ -1,908 +1,476 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Subham Ambulance Service | 24/7 Emergency Ambulance in Patna</title>
-  <meta name="description" content="Subham Ambulance Service – Fast, reliable 24/7 emergency ambulance in Patna, Bihar. ALS, BLS & Freezer Box ambulance. Call now: +91 7050136706." />
-  <meta name="keywords" content="Ambulance Service in Patna, Emergency Ambulance Patna, 24/7 Ambulance Patna, ALS Ambulance Patna, BLS Ambulance Patna" />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://subhamambulance.in/" />
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Subham Ambulance Service | 24/7 Emergency Ambulance in Patna</title>
+<meta name="description" content="Subham Ambulance Service – Fast 24/7 emergency ambulance in Patna, Bihar. ALS, BLS & Freezer Box. Call: +91 7050136706"/>
+<meta name="keywords" content="Ambulance Service in Patna, Emergency Ambulance Patna, 24/7 Ambulance Patna, ALS Ambulance Patna"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Subham Ambulance Service","telephone":"+917050136706","description":"24/7 Emergency Ambulance Service in Patna, Bihar","address":{"@type":"PostalAddress","addressLocality":"Patna","addressRegion":"Bihar","addressCountry":"IN"},"openingHours":"Mo-Su 00:00-24:00","priceRange":"₹"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --red:#E8001D;--red2:#ff1a35;--red-glow:rgba(232,0,29,.35);
+  --navy:#050e2b;--navy2:#0c1d4a;--navy3:#112266;
+  --blue:#1a3bcc;
+  --white:#fff;--off:#f0f4ff;--gray:#5a6a8a;--border:#dde5ff;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;background:#fff;color:var(--navy);overflow-x:hidden;padding-bottom:72px}
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Subham Ambulance Service | 24/7 Emergency Ambulance in Patna" />
-  <meta property="og:description" content="Fast, reliable 24/7 emergency ambulance service in Patna. Call +91 7050136706." />
-  <meta property="og:type" content="website" />
+/* TOPBAR */
+.topbar{
+  background:var(--red);color:#fff;
+  text-align:center;padding:10px 16px;
+  font-family:'Rajdhani',sans-serif;font-size:15px;font-weight:700;letter-spacing:.5px;
+  display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;
+}
+.topbar a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
+.pulse-dot{width:9px;height:9px;border-radius:50%;background:#fff;animation:pdot 1.4s infinite;flex-shrink:0}
+@keyframes pdot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
 
-  <!-- Local Business Schema -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Subham Ambulance Service",
-    "description": "24/7 Emergency Ambulance Service in Patna, Bihar providing ALS, BLS and Freezer Box ambulances.",
-    "telephone": "+917050136706",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Patna",
-      "addressRegion": "Bihar",
-      "addressCountry": "IN"
-    },
-    "openingHours": "Mo-Su 00:00-24:00",
-    "priceRange": "₹",
-    "image": "",
-    "url": "https://subhamambulance.in/"
-  }
-  </script>
+/* NAV */
+nav{
+  background:#fff;border-bottom:2px solid var(--border);
+  position:sticky;top:0;z-index:200;
+  padding:0 20px;height:64px;
+  display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 2px 16px rgba(10,36,99,.08);
+}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{
+  width:42px;height:42px;border-radius:10px;
+  background:linear-gradient(135deg,var(--red),#ff4d60);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;flex-shrink:0;box-shadow:0 4px 14px var(--red-glow);
+}
+.logo-text strong{display:block;font-family:'Rajdhani',sans-serif;font-size:17px;font-weight:700;color:var(--navy)}
+.logo-text span{font-size:11px;color:var(--gray);font-weight:600}
+.nav-btn{
+  background:var(--red);color:#fff;
+  padding:10px 18px;border-radius:10px;
+  font-family:'Rajdhani',sans-serif;font-weight:700;font-size:15px;
+  text-decoration:none;white-space:nowrap;
+  box-shadow:0 4px 16px var(--red-glow);
+  display:flex;align-items:center;gap:6px;
+  transition:transform .15s,box-shadow .15s;
+}
+.nav-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px var(--red-glow)}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+/* HERO */
+.hero{
+  background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 45%,var(--navy3) 100%);
+  position:relative;overflow:hidden;
+  padding:60px 24px 64px;text-align:center;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background-image:linear-gradient(rgba(0,194,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,194,255,.04) 1px,transparent 1px);
+  background-size:32px 32px;pointer-events:none;
+}
+.hero-orb{
+  position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,0,29,.18) 0%,transparent 70%);
+  top:-120px;left:50%;transform:translateX(-50%);pointer-events:none;
+}
+.hero-content{position:relative;z-index:1;max-width:480px;margin:0 auto}
 
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+.hero-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,215,0,.12);border:1px solid rgba(255,215,0,.35);
+  color:#ffd700;border-radius:50px;padding:7px 18px;
+  font-size:13px;font-weight:700;margin-bottom:24px;letter-spacing:.3px;
+}
+.hero h1{
+  font-family:'Rajdhani',sans-serif;
+  font-size:clamp(32px,9vw,52px);font-weight:700;
+  color:#fff;line-height:1.1;margin-bottom:14px;
+}
+.hero h1 em{color:var(--red2);font-style:normal}
+.hero-sub{
+  font-size:clamp(14px,4vw,17px);color:rgba(255,255,255,.75);
+  margin-bottom:20px;font-weight:600;line-height:1.5;
+}
+.urgency-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(232,0,29,.15);border:1.5px solid rgba(232,0,29,.5);
+  border-radius:10px;padding:10px 22px;
+  color:#ff8a97;font-size:14px;font-weight:800;
+  margin-bottom:32px;animation:upulse 2s infinite;
+}
+@keyframes upulse{0%,100%{box-shadow:0 0 0 0 rgba(232,0,29,.3)}50%{box-shadow:0 0 0 10px rgba(232,0,29,0)}}
+.siren{animation:sspin .8s linear infinite alternate;display:inline-block}
+@keyframes sspin{from{transform:scale(1)}to{transform:scale(1.2)}}
 
-    :root {
-      --red: #E8001D;
-      --red-dark: #b8001a;
-      --red-light: #ff3347;
-      --blue: #0a2463;
-      --blue-mid: #1a3a8f;
-      --blue-light: #2563eb;
-      --white: #ffffff;
-      --off-white: #f8faff;
-      --gray: #6b7280;
-      --gray-light: #f1f5f9;
-      --border: #e2e8f0;
-      --shadow: 0 4px 24px rgba(10,36,99,0.10);
-      --shadow-red: 0 4px 20px rgba(232,0,29,0.25);
-      --shadow-lg: 0 8px 40px rgba(10,36,99,0.15);
-    }
+.hero-btns{display:flex;flex-direction:column;gap:14px;align-items:center;margin-bottom:36px}
+.hero-btns a{
+  width:100%;max-width:360px;
+  padding:18px 24px;border-radius:14px;
+  font-family:'Rajdhani',sans-serif;font-size:20px;font-weight:700;letter-spacing:.5px;
+  text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;
+  transition:transform .15s,box-shadow .15s;position:relative;overflow:hidden;
+}
+.hero-btns a::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.08) 0%,transparent 100%)}
+.btn-call-big{background:linear-gradient(135deg,var(--red),#c80017);color:#fff !important;box-shadow:0 8px 28px rgba(232,0,29,.5)}
+.btn-call-big:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(232,0,29,.6)}
+.btn-wa-big{background:linear-gradient(135deg,#25d366,#128c4e);color:#fff !important;box-shadow:0 8px 28px rgba(37,211,102,.4)}
+.btn-wa-big:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(37,211,102,.5)}
 
-    html { scroll-behavior: smooth; }
+.trust-row{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:center}
+.trust-item{display:flex;align-items:center;gap:7px;color:rgba(255,255,255,.7);font-size:13px;font-weight:700}
+.check{width:20px;height:20px;border-radius:50%;background:rgba(0,200,83,.2);border:1px solid rgba(0,200,83,.4);display:flex;align-items:center;justify-content:center;color:#00e676;font-size:11px;flex-shrink:0}
 
-    body {
-      font-family: 'Inter', sans-serif;
-      color: var(--blue);
-      background: var(--white);
-      overflow-x: hidden;
-      padding-bottom: 80px; /* space for sticky bar */
-    }
+/* WAVE */
+.wave{display:block;width:100%;height:48px;margin-top:-1px}
 
-    /* ── TOPBAR ─────────────────────────────── */
-    .topbar {
-      background: var(--blue);
-      color: var(--white);
-      text-align: center;
-      padding: 8px 16px;
-      font-size: 13px;
-      font-family: 'Poppins', sans-serif;
-      font-weight: 600;
-      letter-spacing: 0.3px;
-    }
-    .topbar a { color: #ffd700; text-decoration: none; }
+/* STATS */
+.stats-strip{
+  background:var(--navy);padding:32px 24px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:0;text-align:center;
+}
+.stat{padding:12px 8px;position:relative}
+.stat:not(:last-child)::after{content:'';position:absolute;right:0;top:20%;height:60%;width:1px;background:rgba(255,255,255,.12)}
+.stat-num{font-family:'Rajdhani',sans-serif;font-size:30px;font-weight:700;color:var(--red2);display:block;line-height:1;margin-bottom:4px}
+.stat-label{font-size:11px;color:rgba(255,255,255,.55);font-weight:700;letter-spacing:.5px;text-transform:uppercase}
 
-    /* ── NAVBAR ─────────────────────────────── */
-    nav {
-      background: var(--white);
-      box-shadow: 0 2px 12px rgba(10,36,99,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      padding: 12px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
+/* COMMON */
+section{padding:56px 24px}
+.container{max-width:540px;margin:0 auto}
+.sec-label{
+  display:inline-block;
+  background:linear-gradient(90deg,var(--red),#ff5568);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  font-family:'Rajdhani',sans-serif;font-size:13px;font-weight:700;
+  letter-spacing:2.5px;text-transform:uppercase;margin-bottom:8px;
+}
+.sec-title{font-family:'Rajdhani',sans-serif;font-size:clamp(24px,6vw,34px);font-weight:700;color:var(--navy);line-height:1.15;margin-bottom:12px}
+.sec-desc{font-size:15px;color:var(--gray);line-height:1.7}
+.sec-head{text-align:center;margin-bottom:40px}
 
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .nav-logo .logo-icon {
-      width: 40px;
-      height: 40px;
-      background: var(--red);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      flex-shrink: 0;
-      box-shadow: var(--shadow-red);
-    }
-    .nav-logo-text {
-      line-height: 1.1;
-    }
-    .nav-logo-text strong {
-      display: block;
-      font-family: 'Poppins', sans-serif;
-      font-size: 15px;
-      font-weight: 800;
-      color: var(--blue);
-    }
-    .nav-logo-text span {
-      font-size: 11px;
-      color: var(--gray);
-    }
-    .nav-call {
-      background: var(--red);
-      color: var(--white);
-      padding: 9px 16px;
-      border-radius: 8px;
-      font-family: 'Poppins', sans-serif;
-      font-weight: 700;
-      font-size: 13px;
-      text-decoration: none;
-      white-space: nowrap;
-      box-shadow: var(--shadow-red);
-      transition: background 0.2s;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .nav-call:hover { background: var(--red-dark); }
+/* ABOUT */
+.about{background:var(--off)}
+.about-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+.about-card{
+  background:#fff;border-radius:16px;padding:22px 18px;
+  box-shadow:0 4px 20px rgba(26,59,204,.07);border:1.5px solid var(--border);
+  text-align:center;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.about-card:hover{transform:translateY(-4px);box-shadow:0 10px 32px rgba(232,0,29,.12);border-color:rgba(232,0,29,.3)}
+.about-icon{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,#fff0f2,#ffe0e4);display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 12px;box-shadow:0 4px 14px rgba(232,0,29,.1)}
+.about-card h4{font-family:'Rajdhani',sans-serif;font-size:15px;font-weight:700;color:var(--navy);margin-bottom:5px}
+.about-card p{font-size:12px;color:var(--gray);line-height:1.55}
 
-    /* ── HERO ────────────────────────────────── */
-    .hero {
-      background: linear-gradient(135deg, var(--blue) 0%, var(--blue-mid) 55%, #1e3fa0 100%);
-      position: relative;
-      overflow: hidden;
-      padding: 56px 20px 52px;
-      text-align: center;
-    }
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: -60px; right: -60px;
-      width: 300px; height: 300px;
-      border-radius: 50%;
-      background: rgba(232,0,29,0.12);
-      pointer-events: none;
-    }
-    .hero::after {
-      content: '';
-      position: absolute;
-      bottom: -80px; left: -60px;
-      width: 260px; height: 260px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.04);
-      pointer-events: none;
-    }
+/* SERVICES */
+.services{background:#fff}
+.svc-list{display:flex;flex-direction:column;gap:18px}
+.svc-card{
+  border-radius:16px;padding:24px 22px;background:#fff;
+  border:1.5px solid var(--border);box-shadow:0 4px 20px rgba(26,59,204,.06);
+  display:flex;align-items:flex-start;gap:18px;
+  position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.svc-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--red),#ff5568);border-radius:4px 0 0 4px}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 10px 32px rgba(232,0,29,.12);border-color:rgba(232,0,29,.3)}
+.svc-ico{width:60px;height:60px;border-radius:14px;background:linear-gradient(135deg,var(--red),#ff4d60);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;box-shadow:0 6px 20px var(--red-glow)}
+.svc-tag{display:inline-block;background:var(--off);color:var(--navy2);border-radius:4px;font-size:10px;font-weight:800;padding:2px 8px;letter-spacing:.8px;text-transform:uppercase;margin-bottom:7px;border:1px solid var(--border)}
+.svc-card h3{font-family:'Rajdhani',sans-serif;font-size:19px;font-weight:700;color:var(--navy);margin-bottom:6px}
+.svc-card p{font-size:13px;color:var(--gray);line-height:1.6}
 
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: rgba(255,255,255,0.12);
-      border: 1px solid rgba(255,255,255,0.25);
-      color: #ffd700;
-      border-radius: 50px;
-      padding: 6px 14px;
-      font-size: 12px;
-      font-weight: 600;
-      margin-bottom: 20px;
-      letter-spacing: 0.4px;
-    }
+/* WHY */
+.why{background:linear-gradient(150deg,var(--navy) 0%,var(--navy2) 60%,var(--navy3) 100%);position:relative;overflow:hidden}
+.why::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(0,194,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,194,255,.03) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.why .sec-label{-webkit-text-fill-color:#ffd700;background:none;color:#ffd700}
+.why .sec-title{color:#fff}
+.why .sec-desc{color:rgba(255,255,255,.6)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px;position:relative;z-index:1}
+.why-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:24px 18px;text-align:center;transition:background .2s,border-color .2s,transform .2s}
+.why-card:hover{background:rgba(255,255,255,.09);border-color:rgba(232,0,29,.4);transform:translateY(-3px)}
+.why-card .w-ico{font-size:34px;margin-bottom:12px;display:block}
+.why-card h4{font-family:'Rajdhani',sans-serif;font-size:15px;font-weight:700;color:#fff;margin-bottom:5px;line-height:1.2}
+.why-card p{font-size:12px;color:rgba(255,255,255,.55);line-height:1.5}
 
-    .hero h1 {
-      font-family: 'Poppins', sans-serif;
-      font-size: clamp(26px, 7vw, 42px);
-      font-weight: 900;
-      color: var(--white);
-      line-height: 1.15;
-      margin-bottom: 12px;
-      position: relative;
-    }
-    .hero h1 span { color: #ff4d62; }
+/* CTA BAND */
+.cta-band{background:linear-gradient(135deg,var(--red) 0%,#b8001a 100%);padding:52px 24px;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:'🚑';position:absolute;font-size:200px;opacity:.04;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.cta-band h2{font-family:'Rajdhani',sans-serif;font-size:clamp(22px,6vw,32px);font-weight:700;color:#fff;margin-bottom:8px;position:relative;z-index:1}
+.cta-band p{color:rgba(255,255,255,.8);font-size:15px;margin-bottom:28px;position:relative;z-index:1}
+.cta-btns{display:flex;flex-direction:column;gap:14px;align-items:center;position:relative;z-index:1}
+.cta-btns a{width:100%;max-width:340px;padding:17px 24px;border-radius:14px;font-family:'Rajdhani',sans-serif;font-size:18px;font-weight:700;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;transition:transform .15s,box-shadow .15s}
+.cta-white{background:#fff;color:var(--red) !important;box-shadow:0 6px 24px rgba(0,0,0,.2)}
+.cta-white:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,0,0,.3)}
+.cta-green2{background:linear-gradient(135deg,#25d366,#128c4e);color:#fff !important;box-shadow:0 6px 24px rgba(37,211,102,.3)}
+.cta-green2:hover{transform:translateY(-2px)}
 
-    .hero-sub {
-      font-size: clamp(14px, 4vw, 18px);
-      color: rgba(255,255,255,0.85);
-      margin-bottom: 10px;
-      font-weight: 500;
-    }
+/* CONTACT */
+.contact{background:var(--off)}
+.contact-list{display:flex;flex-direction:column;gap:14px;margin-bottom:28px}
+.contact-item{background:#fff;border-radius:14px;border:1.5px solid var(--border);box-shadow:0 4px 20px rgba(26,59,204,.06);display:flex;align-items:center;gap:16px;padding:20px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
+.contact-item:hover{border-color:var(--red);transform:translateY(-3px);box-shadow:0 8px 28px rgba(232,0,29,.12)}
+.ci-icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.ci-red{background:rgba(232,0,29,.09)}
+.ci-green{background:rgba(37,211,102,.12)}
+.ci-blue{background:rgba(26,59,204,.08)}
+.contact-item h4{font-family:'Rajdhani',sans-serif;font-size:13px;font-weight:700;color:var(--gray);text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px}
+.contact-item .val{font-family:'Rajdhani',sans-serif;font-size:18px;font-weight:700;color:var(--red)}
+.contact-item .val-gray{font-size:14px;color:var(--navy);font-weight:700;font-family:'Rajdhani',sans-serif;line-height:1.4}
+.map-box{border-radius:16px;overflow:hidden;border:2px solid var(--border);box-shadow:0 8px 36px rgba(26,59,204,.10)}
+.map-box iframe{width:100%;height:240px;border:0;display:block}
 
-    .hero-urgency {
-      background: rgba(232,0,29,0.20);
-      border: 1px solid rgba(232,0,29,0.45);
-      border-radius: 8px;
-      display: inline-block;
-      padding: 8px 18px;
-      color: #ff8a97;
-      font-size: 14px;
-      font-weight: 600;
-      margin-bottom: 28px;
-      animation: pulse-glow 2s infinite;
-    }
+/* FOOTER */
+footer{background:var(--navy);padding:40px 24px;text-align:center;border-top:3px solid var(--red)}
+.footer-logo{font-family:'Rajdhani',sans-serif;font-size:22px;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:8px}
+.footer-tag{font-size:13px;color:rgba(255,255,255,.5);margin-bottom:16px}
+footer a{display:inline-flex;align-items:center;gap:6px;color:#ffd700;text-decoration:none;font-family:'Rajdhani',sans-serif;font-size:18px;font-weight:700}
+.footer-line{height:1px;background:rgba(255,255,255,.1);margin:20px 0}
+.footer-copy{font-size:12px;color:rgba(255,255,255,.3)}
 
-    @keyframes pulse-glow {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(232,0,29,0.3); }
-      50% { box-shadow: 0 0 0 8px rgba(232,0,29,0); }
-    }
+/* STICKY BAR */
+.sticky-bar{position:fixed;bottom:0;left:0;right:0;z-index:300;display:flex;box-shadow:0 -4px 24px rgba(0,0,0,.25)}
+.sticky-bar a{flex:1;padding:17px 10px;display:flex;align-items:center;justify-content:center;gap:8px;font-family:'Rajdhani',sans-serif;font-size:17px;font-weight:700;text-decoration:none;color:#fff;letter-spacing:.3px}
+.sb-call{background:var(--red)}
+.sb-wa{background:linear-gradient(90deg,#25d366,#20b558)}
 
-    .hero-btns {
-      display: flex;
-      flex-direction: column;
-      gap: 13px;
-      align-items: center;
-      margin-bottom: 32px;
-    }
-    .hero-btns a {
-      width: 100%;
-      max-width: 320px;
-      padding: 16px 24px;
-      border-radius: 12px;
-      font-family: 'Poppins', sans-serif;
-      font-size: 17px;
-      font-weight: 800;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      transition: transform 0.15s, box-shadow 0.15s;
-      letter-spacing: 0.2px;
-    }
-    .btn-call {
-      background: var(--red);
-      color: var(--white) !important;
-      box-shadow: 0 6px 24px rgba(232,0,29,0.45);
-    }
-    .btn-call:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(232,0,29,0.55); }
+/* WA FLOAT */
+.wa-float{position:fixed;right:16px;bottom:82px;z-index:250;width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,#25d366,#128c4e);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(37,211,102,.5);text-decoration:none;animation:wafloat 3s ease-in-out infinite}
+@keyframes wafloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.wa-float svg{width:32px;height:32px;fill:#fff}
 
-    .btn-wa {
-      background: #25d366;
-      color: var(--white) !important;
-      box-shadow: 0 6px 24px rgba(37,211,102,0.35);
-    }
-    .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(37,211,102,0.45); }
+/* DIVIDER */
+.red-divider{height:4px;background:linear-gradient(90deg,var(--red),var(--blue),var(--red))}
 
-    .trust-strip {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 16px 24px;
-      position: relative;
-    }
-    .trust-item {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      color: rgba(255,255,255,0.80);
-      font-size: 13px;
-      font-weight: 500;
-    }
-    .trust-item .dot { color: #ffd700; font-size: 16px; }
+/* FADE IN */
+.fade-in{opacity:0;transform:translateY(28px);transition:opacity .55s ease,transform .55s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
 
-    /* ── SECTION COMMON ─────────────────────── */
-    section { padding: 56px 20px; }
-    .section-label {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: var(--red);
-      margin-bottom: 8px;
-      display: block;
-    }
-    .section-title {
-      font-family: 'Poppins', sans-serif;
-      font-size: clamp(22px, 5.5vw, 32px);
-      font-weight: 800;
-      color: var(--blue);
-      line-height: 1.2;
-      margin-bottom: 14px;
-    }
-    .section-desc {
-      color: var(--gray);
-      font-size: 15px;
-      line-height: 1.65;
-      max-width: 560px;
-    }
-    .section-header { margin-bottom: 36px; }
-    .center { text-align: center; }
-    .center .section-desc { margin: 0 auto; }
-
-    /* ── ABOUT ──────────────────────────────── */
-    .about { background: var(--off-white); }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-top: 32px;
-    }
-    .about-card {
-      background: var(--white);
-      border-radius: 14px;
-      padding: 20px 18px;
-      box-shadow: var(--shadow);
-      display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      border-left: 3px solid var(--red);
-      transition: transform 0.2s;
-    }
-    .about-card:hover { transform: translateY(-3px); }
-    .about-card .ico {
-      font-size: 26px;
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-    .about-card h4 {
-      font-family: 'Poppins', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--blue);
-      margin-bottom: 4px;
-    }
-    .about-card p {
-      font-size: 12px;
-      color: var(--gray);
-      line-height: 1.55;
-    }
-
-    /* ── SERVICES ───────────────────────────── */
-    .services { background: var(--white); }
-
-    .service-cards {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-    .service-card {
-      background: var(--white);
-      border-radius: 16px;
-      padding: 26px 22px;
-      box-shadow: var(--shadow);
-      border: 1.5px solid var(--border);
-      display: flex;
-      align-items: flex-start;
-      gap: 18px;
-      transition: box-shadow 0.2s, border-color 0.2s, transform 0.2s;
-    }
-    .service-card:hover {
-      border-color: var(--red);
-      box-shadow: 0 6px 28px rgba(232,0,29,0.12);
-      transform: translateY(-3px);
-    }
-    .service-icon {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, var(--red) 0%, var(--red-light) 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 26px;
-      flex-shrink: 0;
-      box-shadow: var(--shadow-red);
-    }
-    .service-card h3 {
-      font-family: 'Poppins', sans-serif;
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--blue);
-      margin-bottom: 6px;
-    }
-    .service-card p {
-      font-size: 14px;
-      color: var(--gray);
-      line-height: 1.6;
-    }
-    .service-tag {
-      display: inline-block;
-      background: var(--gray-light);
-      color: var(--blue-mid);
-      border-radius: 4px;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 8px;
-      margin-bottom: 8px;
-      letter-spacing: 0.5px;
-    }
-
-    /* ── WHY US ─────────────────────────────── */
-    .why { background: var(--blue); }
-    .why .section-title { color: var(--white); }
-    .why .section-desc { color: rgba(255,255,255,0.7); }
-    .why .section-label { color: #ffd700; }
-
-    .why-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-top: 32px;
-    }
-    .why-card {
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 14px;
-      padding: 22px 18px;
-      text-align: center;
-      transition: background 0.2s;
-    }
-    .why-card:hover { background: rgba(255,255,255,0.10); }
-    .why-card .ico { font-size: 32px; margin-bottom: 10px; display: block; }
-    .why-card h4 {
-      font-family: 'Poppins', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--white);
-      line-height: 1.3;
-    }
-    .why-card p {
-      font-size: 12px;
-      color: rgba(255,255,255,0.6);
-      margin-top: 5px;
-      line-height: 1.5;
-    }
-
-    /* ── CTA BAND ───────────────────────────── */
-    .cta-band {
-      background: linear-gradient(90deg, var(--red) 0%, #c20016 100%);
-      padding: 40px 20px;
-      text-align: center;
-    }
-    .cta-band h2 {
-      font-family: 'Poppins', sans-serif;
-      font-size: clamp(20px, 5vw, 28px);
-      font-weight: 900;
-      color: var(--white);
-      margin-bottom: 8px;
-    }
-    .cta-band p {
-      color: rgba(255,255,255,0.85);
-      font-size: 15px;
-      margin-bottom: 24px;
-    }
-    .cta-band-btns {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      align-items: center;
-    }
-    .cta-band-btns a {
-      width: 100%;
-      max-width: 300px;
-      padding: 15px 24px;
-      border-radius: 12px;
-      font-family: 'Poppins', sans-serif;
-      font-size: 16px;
-      font-weight: 800;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-    .cta-white {
-      background: var(--white);
-      color: var(--red) !important;
-    }
-    .cta-green {
-      background: #25d366;
-      color: var(--white) !important;
-    }
-
-    /* ── CONTACT ────────────────────────────── */
-    .contact { background: var(--off-white); }
-
-    .contact-cards {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      margin-bottom: 28px;
-    }
-    .contact-card {
-      background: var(--white);
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: var(--shadow);
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      text-decoration: none;
-      color: inherit;
-      border: 1.5px solid transparent;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .contact-card:hover {
-      border-color: var(--red);
-      transform: translateY(-2px);
-    }
-    .contact-card .cc-icon {
-      width: 50px;
-      height: 50px;
-      border-radius: 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 22px;
-      flex-shrink: 0;
-    }
-    .cc-red { background: rgba(232,0,29,0.10); }
-    .cc-green { background: rgba(37,211,102,0.12); }
-    .cc-blue { background: rgba(10,36,99,0.08); }
-    .contact-card h4 {
-      font-family: 'Poppins', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--blue);
-      margin-bottom: 3px;
-    }
-    .contact-card span {
-      font-size: 15px;
-      color: var(--red);
-      font-weight: 600;
-    }
-    .contact-card .loc-text {
-      font-size: 14px;
-      color: var(--gray);
-    }
-
-    .map-wrap {
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: var(--shadow-lg);
-      border: 2px solid var(--border);
-    }
-    .map-wrap iframe {
-      width: 100%;
-      height: 260px;
-      border: none;
-      display: block;
-    }
-
-    /* ── FOOTER ─────────────────────────────── */
-    footer {
-      background: var(--blue);
-      color: rgba(255,255,255,0.75);
-      text-align: center;
-      padding: 36px 20px;
-    }
-    .footer-logo {
-      font-family: 'Poppins', sans-serif;
-      font-size: 20px;
-      font-weight: 900;
-      color: var(--white);
-      margin-bottom: 6px;
-    }
-    .footer-tagline {
-      font-size: 13px;
-      margin-bottom: 14px;
-    }
-    footer a {
-      color: #ffd700;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 15px;
-    }
-    .footer-divider {
-      height: 1px;
-      background: rgba(255,255,255,0.12);
-      margin: 18px 0;
-    }
-    .footer-copy {
-      font-size: 12px;
-      color: rgba(255,255,255,0.4);
-    }
-
-    /* ── STICKY MOBILE CALL BAR ─────────────── */
-    .sticky-call-bar {
-      position: fixed;
-      bottom: 0; left: 0; right: 0;
-      z-index: 200;
-      display: flex;
-      gap: 0;
-      box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
-    }
-    .sticky-call-bar a {
-      flex: 1;
-      padding: 16px 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-family: 'Poppins', sans-serif;
-      font-size: 15px;
-      font-weight: 800;
-      text-decoration: none;
-      color: var(--white);
-    }
-    .scb-call { background: var(--red); }
-    .scb-wa { background: #25d366; }
-
-    /* ── WHATSAPP FLOAT ─────────────────────── */
-    .wa-float {
-      position: fixed;
-      right: 18px;
-      bottom: 90px;
-      z-index: 190;
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      background: #25d366;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 4px 20px rgba(37,211,102,0.5);
-      animation: wa-bounce 2.5s infinite;
-      text-decoration: none;
-    }
-    @keyframes wa-bounce {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
-    }
-    .wa-float svg { width: 30px; height: 30px; fill: white; }
-
-    /* ── DIVIDER ────────────────────────────── */
-    .divider {
-      height: 3px;
-      background: linear-gradient(90deg, var(--red) 0%, var(--blue) 100%);
-      opacity: 0.18;
-    }
-
-    /* ── RESPONSIVE TWEAKS ──────────────────── */
-    @media (min-width: 600px) {
-      .hero-btns { flex-direction: row; justify-content: center; }
-      .hero-btns a { max-width: 220px; }
-      .service-cards {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-      }
-      .service-card { flex-direction: column; }
-      .cta-band-btns { flex-direction: row; justify-content: center; }
-    }
-
-    @media (min-width: 900px) {
-      .service-cards { grid-template-columns: 1fr 1fr 1fr; }
-      .about-grid { grid-template-columns: 1fr 1fr 1fr 1fr; }
-      .why-grid { grid-template-columns: repeat(5, 1fr); }
-      .map-wrap iframe { height: 340px; }
-    }
-  </style>
+@media(min-width:540px){
+  .hero-btns{flex-direction:row;justify-content:center}
+  .hero-btns a{max-width:220px}
+  .cta-btns{flex-direction:row;justify-content:center}
+}
+@media(min-width:800px){
+  .svc-list{display:grid;grid-template-columns:repeat(3,1fr)}
+  .svc-card{flex-direction:column}
+  .about-cards{grid-template-columns:repeat(4,1fr)}
+  .why-grid{grid-template-columns:repeat(5,1fr)}
+}
+</style>
 </head>
 <body>
 
-  <!-- TOP BAR -->
-  <div class="topbar">
-    🚑 24/7 Emergency Ambulance — Call Now: <a href="tel:+917050136706">+91 7050136706</a>
-  </div>
+<!-- TOPBAR -->
+<div class="topbar">
+  <span class="pulse-dot"></span>
+  EMERGENCY LINE — <a href="tel:+917050136706">+91 7050136706</a> &nbsp;|&nbsp; 24/7 Available in Patna
+</div>
 
-  <!-- NAV -->
-  <nav aria-label="Main navigation">
-    <div class="nav-logo">
-      <div class="logo-icon">🚑</div>
-      <div class="nav-logo-text">
-        <strong>Subham Ambulance</strong>
-        <span>24/7 Emergency Service</span>
-      </div>
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <div class="logo-icon">🚑</div>
+    <div class="logo-text">
+      <strong>Subham Ambulance</strong>
+      <span>24/7 Emergency · Patna, Bihar</span>
     </div>
-    <a class="nav-call" href="tel:+917050136706">📞 Call Now</a>
-  </nav>
+  </div>
+  <a class="nav-btn" href="tel:+917050136706">📞 Call Now</a>
+</nav>
 
-  <!-- HERO -->
-  <section class="hero" aria-labelledby="hero-heading">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-orb"></div>
+  <div class="hero-content fade-in">
     <div class="hero-badge">⭐ Trusted by 100+ Families in Patna</div>
-    <h1 id="hero-heading">24/7 Ambulance<br>Service in <span>Patna</span></h1>
-    <p class="hero-sub">Fast, Reliable &amp; Emergency Medical Transport</p>
-    <div class="hero-urgency">🚑 Reach within minutes — Call Now!</div>
+    <h1>24/7 Ambulance<br>Service in <em>Patna</em></h1>
+    <p class="hero-sub">Fast, Reliable &amp; Emergency Medical Transport<br>Across Patna &amp; Bihar</p>
+    <div class="urgency-pill"><span class="siren">🚨</span> Reach within minutes — Call Now!</div>
     <div class="hero-btns">
-      <a class="btn-call" href="tel:+917050136706" aria-label="Call Subham Ambulance Service">📞 Call Now</a>
-      <a class="btn-wa" href="https://wa.me/917050136706" target="_blank" rel="noopener" aria-label="WhatsApp Subham Ambulance Service">💬 WhatsApp Now</a>
+      <a class="btn-call-big" href="tel:+917050136706">📞 Call Now</a>
+      <a class="btn-wa-big" href="https://wa.me/917050136706" target="_blank" rel="noopener">💬 WhatsApp</a>
     </div>
-    <div class="trust-strip">
-      <div class="trust-item"><span class="dot">✔</span> Available 24/7</div>
-      <div class="trust-item"><span class="dot">✔</span> Quick Response</div>
-      <div class="trust-item"><span class="dot">✔</span> Trained Staff</div>
-      <div class="trust-item"><span class="dot">✔</span> Affordable Pricing</div>
+    <div class="trust-row">
+      <div class="trust-item"><span class="check">✓</span> Available 24/7</div>
+      <div class="trust-item"><span class="check">✓</span> Quick Response</div>
+      <div class="trust-item"><span class="check">✓</span> Trained Staff</div>
+      <div class="trust-item"><span class="check">✓</span> Affordable</div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <div class="divider"></div>
+<svg class="wave" viewBox="0 0 1440 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" style="background:var(--navy)">
+  <path d="M0,48 C360,0 1080,0 1440,48 L1440,48 L0,48 Z" fill="#fff"/>
+</svg>
 
-  <!-- ABOUT -->
-  <section class="about" aria-labelledby="about-heading">
-    <div class="section-header">
-      <span class="section-label">About Us</span>
-      <h2 class="section-title" id="about-heading">Patna's Trusted<br>Ambulance Partner</h2>
-      <p class="section-desc">Subham Ambulance Service is a trusted emergency medical transport provider serving Patna and surrounding areas. We operate round-the-clock to ensure patients receive timely, safe, and professional medical transportation whenever they need it most.</p>
+<!-- STATS -->
+<div class="stats-strip fade-in">
+  <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Always On</span></div>
+  <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Families Helped</span></div>
+  <div class="stat"><span class="stat-num">Fast</span><span class="stat-label">Response Time</span></div>
+</div>
+
+<div class="red-divider"></div>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="container">
+    <div class="sec-head fade-in">
+      <span class="sec-label">About Us</span>
+      <h2 class="sec-title">Patna's Trusted<br>Ambulance Partner</h2>
+      <p class="sec-desc">Subham Ambulance Service provides professional, fast &amp; reliable 24/7 emergency medical transport in Patna and all surrounding areas of Bihar. Our mission — reach you in time, every time.</p>
     </div>
-    <div class="about-grid">
+    <div class="about-cards fade-in">
       <div class="about-card">
-        <div class="ico">⚡</div>
-        <div>
-          <h4>Quick Response</h4>
-          <p>We dispatch immediately. Our team reaches you in the shortest possible time.</p>
-        </div>
+        <div class="about-icon">⚡</div>
+        <h4>Quick Response</h4>
+        <p>Dispatched instantly — we reach you in the fastest time possible.</p>
       </div>
       <div class="about-card">
-        <div class="ico">👨‍⚕️</div>
-        <div>
-          <h4>Professional Staff</h4>
-          <p>Trained paramedics and drivers who handle emergencies with care.</p>
-        </div>
+        <div class="about-icon">👨‍⚕️</div>
+        <h4>Pro Staff</h4>
+        <p>Trained paramedics &amp; drivers handling emergencies with skill.</p>
       </div>
       <div class="about-card">
-        <div class="ico">🕐</div>
-        <div>
-          <h4>24/7 Available</h4>
-          <p>No holidays, no off-days. We are always ready — day or night.</p>
-        </div>
+        <div class="about-icon">🕐</div>
+        <h4>24/7 Ready</h4>
+        <p>No holidays. No off-days. Always available for you.</p>
       </div>
       <div class="about-card">
-        <div class="ico">📍</div>
-        <div>
-          <h4>All Patna Covered</h4>
-          <p>Serving all areas of Patna and nearby districts of Bihar.</p>
-        </div>
+        <div class="about-icon">📍</div>
+        <h4>All Patna</h4>
+        <p>Serving all zones of Patna &amp; nearby districts of Bihar.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <div class="divider"></div>
+<div class="red-divider"></div>
 
-  <!-- SERVICES -->
-  <section class="services" aria-labelledby="services-heading">
-    <div class="section-header center">
-      <span class="section-label">Our Services</span>
-      <h2 class="section-title" id="services-heading">Ambulance Services<br>in Patna</h2>
-      <p class="section-desc">We provide a full range of medical transport solutions to meet every kind of emergency and non-emergency need.</p>
+<!-- SERVICES -->
+<section class="services">
+  <div class="container">
+    <div class="sec-head fade-in">
+      <span class="sec-label">Our Services</span>
+      <h2 class="sec-title">Ambulance Services<br>in Patna</h2>
+      <p class="sec-desc">Complete range of emergency &amp; non-emergency ambulance services for every need.</p>
     </div>
-    <div class="service-cards">
-      <div class="service-card">
-        <div class="service-icon">❤️‍🔥</div>
+    <div class="svc-list fade-in">
+      <div class="svc-card">
+        <div class="svc-ico">❤️‍🔥</div>
         <div>
-          <span class="service-tag">ADVANCED</span>
+          <span class="svc-tag">Advanced</span>
           <h3>ALS Ambulance</h3>
-          <p>Advanced Life Support ambulance equipped with cardiac monitors, ventilators, defibrillators, and advanced medications for critical emergencies.</p>
+          <p>Advanced Life Support with cardiac monitors, defibrillators, ventilators &amp; advanced medications for critical emergencies.</p>
         </div>
       </div>
-      <div class="service-card">
-        <div class="service-icon">🩺</div>
+      <div class="svc-card">
+        <div class="svc-ico">🩺</div>
         <div>
-          <span class="service-tag">STANDARD</span>
+          <span class="svc-tag">Standard</span>
           <h3>BLS Ambulance</h3>
-          <p>Basic Life Support ambulance with trained staff and essential medical equipment for stable patient transport and non-critical emergencies.</p>
+          <p>Basic Life Support equipped for stable patient transport with trained staff and essential medical gear.</p>
         </div>
       </div>
-      <div class="service-card">
-        <div class="service-icon">❄️</div>
+      <div class="svc-card">
+        <div class="svc-ico">❄️</div>
         <div>
-          <span class="service-tag">SPECIAL</span>
+          <span class="svc-tag">Special</span>
           <h3>Freezer Box Ambulance</h3>
-          <p>Refrigerated mortuary vehicle for dignified and respectful transport of the deceased, available 24/7 across Patna and Bihar.</p>
+          <p>Refrigerated mortuary vehicle for dignified, respectful transport of the deceased — available 24/7 across Patna.</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- WHY CHOOSE US -->
-  <section class="why" aria-labelledby="why-heading">
-    <div class="section-header center">
-      <span class="section-label">Why Choose Us</span>
-      <h2 class="section-title" id="why-heading">Why Patna Trusts<br>Subham Ambulance</h2>
-      <p class="section-desc">We deliver more than transport — we deliver peace of mind when it matters most.</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-card">
-        <span class="ico">🕐</span>
-        <h4>24/7 Emergency Service</h4>
-        <p>Round-the-clock availability, always.</p>
-      </div>
-      <div class="why-card">
-        <span class="ico">⚡</span>
-        <h4>Fast Arrival Time</h4>
-        <p>Quickest response in Patna.</p>
-      </div>
-      <div class="why-card">
-        <span class="ico">💰</span>
-        <h4>Affordable Pricing</h4>
-        <p>Transparent rates, no hidden costs.</p>
-      </div>
-      <div class="why-card">
-        <span class="ico">🏅</span>
-        <h4>Experienced Team</h4>
-        <p>Skilled, certified medical staff.</p>
-      </div>
-      <div class="why-card">
-        <span class="ico">📍</span>
-        <h4>All Patna Covered</h4>
-        <p>Serving all areas &amp; nearby regions.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA BAND -->
-  <div class="cta-band">
-    <h2>Need Ambulance Right Now?</h2>
-    <p>Call Now for Immediate Ambulance — Available 24/7 Emergency</p>
-    <div class="cta-band-btns">
-      <a class="cta-white" href="tel:+917050136706">📞 +91 7050136706</a>
-      <a class="cta-green" href="https://wa.me/917050136706" target="_blank" rel="noopener">💬 WhatsApp Us</a>
     </div>
   </div>
+</section>
 
-  <!-- CONTACT -->
-  <section class="contact" aria-labelledby="contact-heading">
-    <div class="section-header">
-      <span class="section-label">Contact Us</span>
-      <h2 class="section-title" id="contact-heading">Get In Touch<br>Anytime, Anywhere</h2>
-      <p class="section-desc">Reach us instantly. We are always one call away — 24 hours, 7 days a week, 365 days a year.</p>
+<div class="red-divider"></div>
+
+<!-- WHY US -->
+<section class="why">
+  <div class="container">
+    <div class="sec-head fade-in">
+      <span class="sec-label">Why Choose Us</span>
+      <h2 class="sec-title">Why Patna Trusts<br>Subham Ambulance</h2>
+      <p class="sec-desc">More than transport — we deliver peace of mind when it matters most.</p>
     </div>
-    <div class="contact-cards">
-      <a class="contact-card" href="tel:+917050136706" aria-label="Call us">
-        <div class="cc-icon cc-red">📞</div>
-        <div>
-          <h4>Call Us Directly</h4>
-          <span>+91 7050136706</span>
-        </div>
+    <div class="why-grid fade-in">
+      <div class="why-card"><span class="w-ico">🕐</span><h4>24/7 Emergency</h4><p>Day &amp; night, always ready</p></div>
+      <div class="why-card"><span class="w-ico">⚡</span><h4>Fast Arrival</h4><p>Quickest response in Patna</p></div>
+      <div class="why-card"><span class="w-ico">💰</span><h4>Affordable</h4><p>Fair &amp; transparent pricing</p></div>
+      <div class="why-card"><span class="w-ico">🏅</span><h4>Expert Team</h4><p>Certified medical staff</p></div>
+      <div class="why-card"><span class="w-ico">📍</span><h4>All Patna</h4><p>Full city-wide coverage</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band fade-in">
+  <h2>Need Ambulance Right Now?</h2>
+  <p>Call for Immediate Emergency Ambulance — Available 24/7 in Patna</p>
+  <div class="cta-btns">
+    <a class="cta-white" href="tel:+917050136706">📞 +91 7050136706</a>
+    <a class="cta-green2" href="https://wa.me/917050136706" target="_blank" rel="noopener">💬 WhatsApp Now</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact">
+  <div class="container">
+    <div class="sec-head fade-in">
+      <span class="sec-label">Contact Us</span>
+      <h2 class="sec-title">Get Help Instantly</h2>
+      <p class="sec-desc">One call away — 24 hours, 7 days, 365 days a year. Quick Response Guarantee.</p>
+    </div>
+    <div class="contact-list fade-in">
+      <a class="contact-item" href="tel:+917050136706">
+        <div class="ci-icon ci-red">📞</div>
+        <div><h4>Call Directly</h4><span class="val">+91 7050136706</span></div>
       </a>
-      <a class="contact-card" href="https://wa.me/917050136706" target="_blank" rel="noopener" aria-label="WhatsApp us">
-        <div class="cc-icon cc-green">💬</div>
-        <div>
-          <h4>WhatsApp Message</h4>
-          <span>+91 7050136706</span>
-        </div>
+      <a class="contact-item" href="https://wa.me/917050136706" target="_blank" rel="noopener">
+        <div class="ci-icon ci-green">💬</div>
+        <div><h4>WhatsApp Us</h4><span class="val">+91 7050136706</span></div>
       </a>
-      <div class="contact-card">
-        <div class="cc-icon cc-blue">📍</div>
-        <div>
-          <h4>Location</h4>
-          <p class="loc-text">Patna, Bihar, India<br>Serving Patna &amp; Nearby Areas</p>
-        </div>
+      <div class="contact-item">
+        <div class="ci-icon ci-blue">📍</div>
+        <div><h4>Location</h4><span class="val-gray">Patna, Bihar, India<br>Serving Patna &amp; Nearby Areas</span></div>
       </div>
     </div>
-    <div class="map-wrap">
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115744.66997513073!2d85.07528!3d25.5940853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed58dce6732867%3A0x4059f39a1ac82f06!2sPatna%2C%20Bihar!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-        allowfullscreen=""
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        title="Subham Ambulance Service Location - Patna, Bihar">
-      </iframe>
+    <div class="map-box fade-in">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115744.67!2d85.07528!3d25.5940853!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed58dce6732867%3A0x4059f39a1ac82f06!2sPatna%2C%20Bihar!5e0!3m2!1sen!2sin!4v1700000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Subham Ambulance Location Patna"></iframe>
     </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-logo">🚑 Subham Ambulance Service</div>
-    <div class="footer-tagline">Serving Patna &amp; Nearby Areas — 24/7 Emergency Ready</div>
-    <a href="tel:+917050136706">📞 +91 7050136706</a>
-    <div class="footer-divider"></div>
-    <p class="footer-copy">© 2025 Subham Ambulance Service, Patna, Bihar. All rights reserved.</p>
-  </footer>
-
-  <!-- STICKY CALL BAR (mobile) -->
-  <div class="sticky-call-bar" role="navigation" aria-label="Quick contact">
-    <a class="scb-call" href="tel:+917050136706">📞 Call Now</a>
-    <a class="scb-wa" href="https://wa.me/917050136706" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
+</section>
 
-  <!-- WHATSAPP FLOATING BUTTON -->
-  <a class="wa-float" href="https://wa.me/917050136706" target="_blank" rel="noopener" aria-label="WhatsApp">
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-    </svg>
-  </a>
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">🚑 Subham Ambulance Service</div>
+  <div class="footer-tag">Serving Patna &amp; Nearby Areas — 24/7 Emergency Ready</div>
+  <a href="tel:+917050136706">📞 +91 7050136706</a>
+  <div class="footer-line"></div>
+  <p class="footer-copy">© 2025 Subham Ambulance Service, Patna, Bihar. All rights reserved.</p>
+</footer>
 
-  <script>
-    // Smooth scroll for any in-page anchor links
-    document.querySelectorAll('a[href^="#"]').forEach(a => {
-      a.addEventListener('click', e => {
-        const target = document.querySelector(a.getAttribute('href'));
-        if (target) {
-          e.preventDefault();
-          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-      });
-    });
-  </script>
+<!-- STICKY BAR -->
+<div class="sticky-bar">
+  <a class="sb-call" href="tel:+917050136706">📞 Call Now</a>
+  <a class="sb-wa" href="https://wa.me/917050136706" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<!-- WA FLOAT -->
+<a class="wa-float" href="https://wa.me/917050136706" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+const obs = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})
+},{threshold:0.12});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
 </body>
 </html>
